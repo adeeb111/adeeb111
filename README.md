@@ -21,21 +21,21 @@ A growing collection of tools for the digital world.
 <table>
 <tr><td width="50%" valign="top" align="center">
 
-<a href="https://github.com/adeeb111/AdeeboMeter"><img src="assets/adeebometer-compact.svg?v=2" alt="AdeeboMeter" width="100%"></a>
+<a href="https://github.com/adeeb111/AdeeboMeter"><img src="assets/adeebometer-v3-fixed.svg" alt="AdeeboMeter" width="100%"></a>
 
 [Code](https://github.com/adeeb111/AdeeboMeter) · [Releases](https://github.com/adeeb111/AdeeboMeter/releases) · [Issues](https://github.com/adeeb111/AdeeboMeter/issues)
 
 </td>
 <td width="50%" valign="top" align="center">
 
-<a href="https://github.com/adeeb111/PDFBrick"><img src="assets/pdfbrick-compact.svg?v=2" alt="PDFBrick" width="100%"></a>
+<a href="https://github.com/adeeb111/PDFBrick"><img src="assets/pdfbrick-v3-fixed.svg" alt="PDFBrick" width="100%"></a>
 
 [Code](https://github.com/adeeb111/PDFBrick) · [Releases](https://github.com/adeeb111/PDFBrick/releases) · [Issues](https://github.com/adeeb111/PDFBrick/issues)
 
 </td></tr>
 <tr><td width="50%" valign="top" align="center">
 
-<a href="https://github.com/adeeb111/VeraXfer"><img src="assets/veraxfer-compact.svg?v=2" alt="VeraXfer" width="100%"></a>
+<a href="https://github.com/adeeb111/VeraXfer"><img src="assets/veraxfer-v3-fixed.svg" alt="VeraXfer" width="100%"></a>
 
 [Code](https://github.com/adeeb111/VeraXfer) · [Releases](https://github.com/adeeb111/VeraXfer/releases) · [Issues](https://github.com/adeeb111/VeraXfer/issues)
 
