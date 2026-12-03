@@ -18,29 +18,50 @@ Network Engineer · MEng Internetworking · Independent Developer
 
 A growing collection of tools for the digital world.
 
-<a href="https://github.com/adeeb111/AdeeboMeter"><img src="assets/adeebometer.svg" alt="AdeeboMeter — Understand your network, diagnose your PC and see what happens behind the connection." width="100%"></a>
+<table>
+<tr><td width="50%" valign="top" align="center">
 
-[Repository](https://github.com/adeeb111/AdeeboMeter) · [Releases](https://github.com/adeeb111/AdeeboMeter/releases) · [Feedback](https://github.com/adeeb111/AdeeboMeter/issues) · ![Stars](https://img.shields.io/github/stars/adeeb111/AdeeboMeter?style=flat-square&color=168477)
+<a href="https://github.com/adeeb111/AdeeboMeter"><img src="assets/adeebometer-compact.svg" alt="AdeeboMeter" width="100%"></a>
 
-<a href="https://github.com/adeeb111/PDFBrick"><img src="assets/pdfbrick.svg" alt="PDFBrick — A local-first workspace for PDFs, documents, spreadsheets and presentations." width="100%"></a>
+[Code](https://github.com/adeeb111/AdeeboMeter) · [Releases](https://github.com/adeeb111/AdeeboMeter/releases) · [Issues](https://github.com/adeeb111/AdeeboMeter/issues)
 
-[Repository](https://github.com/adeeb111/PDFBrick) · [Releases](https://github.com/adeeb111/PDFBrick/releases) · [Feedback](https://github.com/adeeb111/PDFBrick/issues) · ![Stars](https://img.shields.io/github/stars/adeeb111/PDFBrick?style=flat-square&color=168477)
+</td>
+<td width="50%" valign="top" align="center">
 
-<a href="https://github.com/adeeb111/VeraXfer"><img src="assets/veraxfer.svg" alt="VeraXfer — A smarter way to download, verify and deliver files." width="100%"></a>
+<a href="https://github.com/adeeb111/PDFBrick"><img src="assets/pdfbrick-compact.svg" alt="PDFBrick" width="100%"></a>
 
-[Repository](https://github.com/adeeb111/VeraXfer) · [Releases](https://github.com/adeeb111/VeraXfer/releases) · [Feedback](https://github.com/adeeb111/VeraXfer/issues) · ![Stars](https://img.shields.io/github/stars/adeeb111/VeraXfer?style=flat-square&color=168477)
+[Code](https://github.com/adeeb111/PDFBrick) · [Releases](https://github.com/adeeb111/PDFBrick/releases) · [Issues](https://github.com/adeeb111/PDFBrick/issues)
 
-<a href="https://github.com/adeeb111/SceneBrick"><img src="assets/scenebrick.svg" alt="SceneBrick — A creative workspace for visual storytelling and bringing ideas to life." width="100%"></a>
+</td></tr>
+<tr><td width="50%" valign="top" align="center">
 
-[Repository](https://github.com/adeeb111/SceneBrick) · [Releases](https://github.com/adeeb111/SceneBrick/releases) · [Feedback](https://github.com/adeeb111/SceneBrick/issues) · ![Stars](https://img.shields.io/github/stars/adeeb111/SceneBrick?style=flat-square&color=168477)
+<a href="https://github.com/adeeb111/VeraXfer"><img src="assets/veraxfer-compact.svg" alt="VeraXfer" width="100%"></a>
 
-<a href="https://github.com/adeeb111/LifeThrift"><img src="assets/lifethrift.svg" alt="LifeThrift — Take control of everyday spending, receipts, budgets and financial planning." width="100%"></a>
+[Code](https://github.com/adeeb111/VeraXfer) · [Releases](https://github.com/adeeb111/VeraXfer/releases) · [Issues](https://github.com/adeeb111/VeraXfer/issues)
 
-[Repository](https://github.com/adeeb111/LifeThrift) · [Releases](https://github.com/adeeb111/LifeThrift/releases) · [Feedback](https://github.com/adeeb111/LifeThrift/issues) · ![Stars](https://img.shields.io/github/stars/adeeb111/LifeThrift?style=flat-square&color=168477)
+</td>
+<td width="50%" valign="top" align="center">
 
-<img src="assets/topogram.svg" alt="Topogram — Transform network configurations and operational evidence into topology and insights." width="100%">
+<a href="https://github.com/adeeb111/SceneBrick"><img src="assets/scenebrick-compact.svg" alt="SceneBrick" width="100%"></a>
 
-*Private engineering project.*
+[Code](https://github.com/adeeb111/SceneBrick) · [Releases](https://github.com/adeeb111/SceneBrick/releases) · [Issues](https://github.com/adeeb111/SceneBrick/issues)
+
+</td></tr>
+<tr><td width="50%" valign="top" align="center">
+
+<a href="https://github.com/adeeb111/LifeThrift"><img src="assets/lifethrift-compact.svg" alt="LifeThrift" width="100%"></a>
+
+[Code](https://github.com/adeeb111/LifeThrift) · [Releases](https://github.com/adeeb111/LifeThrift/releases) · [Issues](https://github.com/adeeb111/LifeThrift/issues)
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<img src="assets/topogram-compact.svg" alt="Topogram" width="100%">
+
+Private engineering project
+
+</td></tr>
+</table>
 
 ---
 
@@ -79,12 +100,9 @@ Containerlab · Wireshark · WinForms
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=adeeb111&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" alt="GitHub statistics" width="48%">
-<img src="https://streak-stats.demolab.com/?user=adeeb111&amp;theme=github-dark-blue&amp;hide_border=true" alt="Contribution streak" width="48%">
+<a href="https://github.com/adeeb111"><img src="https://streak-stats.demolab.com/?user=adeeb111&amp;theme=github-dark-blue&amp;hide_border=true" alt="View contribution streak" width="520"></a>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=adeeb111&amp;theme=github-dark&amp;hide_border=true&amp;color=5eead4&amp;line=5eead4" alt="Contribution activity graph" width="100%">
-
-[View my GitHub activity](https://github.com/adeeb111)
+[Contribution history and activity](https://github.com/adeeb111#contributions) · [Repositories](https://github.com/adeeb111?tab=repositories)
 
 </div>
 
