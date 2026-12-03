@@ -122,6 +122,6 @@ Try it. Break it. Improve it. Share it.
 
 [Explore and support my projects](https://github.com/adeeb111?tab=repositories)
 
-Made in Canada 🇨🇦 · Driven by curiosity
+Made in Bangladesh 🇧🇩 · Driven by curiosity
 
 </div>
