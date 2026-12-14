@@ -23,28 +23,28 @@ A growing collection of tools for the digital world.
 
 <a href="projects/adeebometer.md"><img src="assets/adeebometer-v3-fixed.svg" alt="AdeeboMeter — project overview" width="100%"></a>
 
-[Project overview](projects/adeebometer.md) · [Code](https://github.com/adeeb111/AdeeboMeter) · [Releases](https://github.com/adeeb111/AdeeboMeter/releases)
+[Project overview](projects/adeebometer.md) · [Website](https://adeebometer.com) · [Code](https://github.com/adeeb111/AdeeboMeter) · [Releases](https://github.com/adeeb111/AdeeboMeter/releases)
 
 </td>
 <td width="50%" valign="top" align="center">
 
 <a href="projects/pdfbrick.md"><img src="assets/pdfbrick-v3-fixed.svg" alt="PDFBrick — project overview" width="100%"></a>
 
-[Project overview](projects/pdfbrick.md) · [Code](https://github.com/adeeb111/PDFBrick) · [Releases](https://github.com/adeeb111/PDFBrick/releases)
+[Project overview](projects/pdfbrick.md) · [Website](https://pdfbrick.com) · [Code](https://github.com/adeeb111/PDFBrick) · [Releases](https://github.com/adeeb111/PDFBrick/releases)
 
 </td></tr>
 <tr><td width="50%" valign="top" align="center">
 
 <a href="projects/veraxfer.md"><img src="assets/veraxfer-v3-fixed.svg" alt="VeraXfer — project overview" width="100%"></a>
 
-[Project overview](projects/veraxfer.md) · [Code](https://github.com/adeeb111/VeraXfer) · [Releases](https://github.com/adeeb111/VeraXfer/releases)
+[Project overview](projects/veraxfer.md) · [Website](https://veraxfer.com) · [Code](https://github.com/adeeb111/VeraXfer) · [Releases](https://github.com/adeeb111/VeraXfer/releases)
 
 </td>
 <td width="50%" valign="top" align="center">
 
 <a href="projects/scenebrick.md"><img src="assets/scenebrick-compact.svg" alt="SceneBrick — project overview" width="100%"></a>
 
-[Project overview](projects/scenebrick.md) · [Code](https://github.com/adeeb111/SceneBrick) · [Releases](https://github.com/adeeb111/SceneBrick/releases)
+[Project overview](projects/scenebrick.md) · [Website](https://adeeb111.github.io/SceneBrick/) · [Code](https://github.com/adeeb111/SceneBrick) · [Releases](https://github.com/adeeb111/SceneBrick/releases)
 
 </td></tr>
 <tr><td width="50%" valign="top" align="center">
@@ -65,7 +65,7 @@ A growing collection of tools for the digital world.
 
 <a href="projects/mindbot.md"><img src="assets/mindbot-portfolio.svg" alt="MindBot — project overview" width="100%"></a>
 
-[Project overview](projects/mindbot.md) · [Code](https://github.com/adeeb111/MindBot) · [Releases](https://github.com/adeeb111/MindBot/releases)
+[Project overview](projects/mindbot.md) · [Live demo](https://adeeb111.github.io/MindBot/) · [Code](https://github.com/adeeb111/MindBot) · [Releases](https://github.com/adeeb111/MindBot/releases)
 
 </td>
 <td width="50%" valign="top" align="center">
