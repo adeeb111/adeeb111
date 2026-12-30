@@ -65,7 +65,7 @@ A growing collection of tools for the digital world.
 
 <a href="projects/mindbot.md"><img src="assets/mindbot-portfolio.svg" alt="MindBot — project overview" width="100%"></a>
 
-[Project overview](projects/mindbot.md) · [Live demo](https://adeeb111.github.io/MindBot/) · [Code](https://github.com/adeeb111/MindBot) · [Releases](https://github.com/adeeb111/MindBot/releases)
+[Project overview](projects/mindbot.md) · Private source
 
 </td>
 <td width="50%" valign="top" align="center">
