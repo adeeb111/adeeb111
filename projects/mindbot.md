@@ -22,6 +22,6 @@ Designed for local processing and evidence-grounded answers; not a replacement f
 
 ## Explore
 
-[Source repository](https://github.com/adeeb111/MindBot) · [Releases](https://github.com/adeeb111/MindBot/releases) · [Issues](https://github.com/adeeb111/MindBot/issues) · [Website / demo](https://adeeb111.github.io/MindBot/)
+Private source
 
 [← All projects](../README.md)
